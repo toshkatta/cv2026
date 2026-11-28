@@ -1,0 +1,77 @@
+.text-xs {
+  font-size: 12px;
+  line-height: 16px
+}
+
+.text-sm {
+  font-size: 14px;
+  line-height: 20px
+}
+
+.text-base {
+  font-size: 16px;
+  line-height: 24px
+}
+
+.text-lg {
+  font-size: 18px;
+  line-height: 28px
+}
+
+.text-xl {
+  font-size: 20px;
+  line-height: 28px
+}
+
+.text-2xl {
+  font-size: 24px;
+  line-height: 32px
+}
+
+.text-3xl {
+  font-size: 30px;
+  line-height: 36px
+}
+
+.text-4xl {
+  font-size: 36px;
+  line-height: 40px
+}
+
+.text-5xl {
+  font-size: 48px;
+  line-height: 48px
+}
+
+.text-6xl {
+  font-size: 60px;
+  line-height: 60px
+}
+
+.text-bold {
+  font-weight: 700;
+}
+
+.text-semibold {
+  font-weight: 600;
+}
+
+.text-regular {
+  font-weight: 400;
+}
+
+.color-white {
+    color: #FFF;
+}
+
+.color-black {
+    color: #000;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.half-transparent {
+  opacity: 0.65;
+}

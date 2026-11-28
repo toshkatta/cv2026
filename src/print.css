@@ -1,0 +1,23 @@
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    margin: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  header {
+    display: grid;
+    grid-template-columns: 112px auto;
+    grid-template-rows: repeat(3, auto);
+    justify-content: center;
+  }
+
+  header img {
+    grid-row: 1 / -1;
+  }
+}

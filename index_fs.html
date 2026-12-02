@@ -14,9 +14,9 @@
 
   <body class="text-base text-regular">
     <header class="color-white">
-      <img src="/src/assets/cv_headshot_120x120.png" alt="profile">
+      <img src="/src/assets/cv_headshot_120x120.png" alt="Profile photo">
       <h1 class="text-3xl text-bold">Todor Atanasov</h1>
-      <h3 class="text-xl half-transparent">Senior Frontend Engineer | React & TypeScript | Java & Spring Boot</h3>
+      <h3 class="text-xl half-transparent">Senior Software Engineer | React & TypeScript | Node.js & AWS</h3>
       <div class="contacts text-sm">
         <span>Plovdiv, Bulgaria</span>
         <span class="contacts-separator text-lg text-bold">·</span>
@@ -32,7 +32,7 @@
       <section>
         <h4 class="text-lg text-semibold color-main uppercase">Profile</h4>
         <div class="horizontal-separator"></div>
-        <p class="text-sm">Senior frontend engineer with 10+ years of experience building complex React and TypeScript applications, most recently an AML and transaction-monitoring platform for banks. Strong in frontend architecture, state management, data-heavy interfaces and real-time UIs, with a Domain-Driven Design and functional-programming approach. Experience with Node.js, GraphQL and AWS on the backend. Building backend depth with Java and Spring Boot, demonstrated by JobTracker, a tested, containerised RESTAPI using Spring Security, PostgreSQL and CI. Looking for a role that combines frontend depth with Java and Spring Boot backend work.</p>
+        <p class="text-sm">Senior Software Engineer with 10+ years of professional experience, specializing in frontend development with React and TypeScript. Commercial experience building web applications across the stack, including Node.js serverless functions, authentication and email flows, GraphQL integrations and AWS services. Experienced in frontend architecture, application modernization and API integration, with hands-on Java and Spring Boot experience through a tested, containerized personal project.</p>
       </section>
 
       <section>
@@ -40,50 +40,27 @@
         <div class="horizontal-separator"></div>
 
         <div class="skills-container">
-          <h5 class="text-base text-semibold color-main">Frontend</h5>
-          <p class="text-sm">React, Redux Toolkit, RTK Query, Redux, TypeScript, JavaScript (ES6+), WebSockets, HTML5, CSS/SCSS, Tailwind CSS, Storybook, ApexCharts</p>
+          <h5 class="text-base text-semibold color-main">Frontend (primary)</h5>
+          <p class="text-sm">React, TypeScript, JavaScript (ES6+), Redux Toolkit, RTK Query, WebSockets, Server-Sent Events, HTML5, CSS/SCSS, Tailwind CSS, Storybook, ApexCharts</p>
 
-          <h5 class="text-base text-semibold color-main">Backend</h5>
-          <p class="text-sm">Java, Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Hibernate, JWT, RESTAPIs, OpenAPI/Swagger, Bean Validation, PostgreSQL, Flyway, Node.js, GraphQL</p>
+          <h5 class="text-base text-semibold color-main">Backend & integration</h5>
+          <p class="text-sm">Node.js, AWS serverless functions, REST APIs, GraphQL, authentication and email flows, DynamoDB, Elasticsearch, IAM</p>
 
-          <h5 class="text-base text-semibold color-main">Testing</h5>
-          <p class="text-sm">JUnit 5, Mockito, Testcontainers, Jest, Vitest</p>
+          <h5 class="text-base text-semibold color-main">Java & Spring</h5>
+          <p class="text-sm">Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, PostgreSQL, Flyway, OpenAPI, JUnit 5, Mockito, Testcontainers, Maven (personal project)</p>
 
-          <h5 class="text-base text-semibold color-main">Architecture</h5>
-          <p class="text-sm">Domain-Driven Design, functional programming, separation of concerns, state management design, clean code, unit testing, responsive design</p>
+          <h5 class="text-base text-semibold color-main">Testing & quality</h5>
+          <p class="text-sm">Jest, Vitest, unit and integration testing, code review</p>
 
           <h5 class="text-base text-semibold color-main">Cloud & Tools</h5>
-          <p class="text-sm">AWS (serverless, DynamoDB, Elasticsearch, IAM, Amplify), Docker, Docker Compose, Maven, GitHub Actions (CI), Linux, Webpack, Vite, Git, Agile/Scrum</p>
+          <p class="text-sm">AWS Amplify, Docker, Docker Compose, GitHub Actions, Webpack, Vite, Git, Linux, Agile/Scrum</p>
+          <h5 class="text-base text-semibold color-main">Languages</h5>
+          <p class="text-sm">Bulgarian (native), English (fluent, professional working proficiency)</p>
         </div>
       </section>
 
       <section>
-        <h4 class="text-lg text-semibold color-main uppercase">Selected backend project</h4>
-        <div class="horizontal-separator"></div>
-
-        <h5 class="text-base">JobTracker API · Java 25, Spring Boot 4.1 · <a href="https://github.com/toshkatta/JobTracker" target="_blank">github.com/toshkatta/JobTracker</a></h5>
-        <p class="text-sm">Personal project · RESTAPI for tracking job applications and interview notes, with peruser data.</p>
-
-        <div class="job-bullets text-sm">
-          <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-          <p><span class="text-semibold">Built a REST API</span> with Spring Boot, Spring Data JPA and PostgreSQL: 12 endpoints for job applications and notes, with filtering, sorting, pagination and Bean Validation, a controller/service/repository structure, and Flyway migrations with UUIDv7 keys.</p>
-
-          <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-          <p><span class="text-semibold">Implemented authentication</span> with Spring Security: BCrypt passwords, 15-minute JWT access tokens, and single-use rotating refresh tokens, stored hashed, that revoke the whole session if a used token is replayed.</p>
-
-          <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-          <p><span class="text-semibold">Enforced per-user data isolation</span> at the query level (another user's data returns 404, not 403) and made login responses identical for unknown emails and wrong passwords to prevent account enumeration.</p>
-
-          <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-          <p><span class="text-semibold">Documented the API</span> with OpenAPI 3 and Swagger UI, and standardised errors as RFC 9457 problem responses.</p>
-
-          <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-          <p><span class="text-semibold">Tested and automated:</span> 38 unit and integration tests (JUnit 5, Mockito, MockMvc, Testcontainers against a real PostgreSQL), run on every push by GitHub Actions with Checkstyle; packaged as a multi-stage Docker image with Docker Compose.</p>
-        </div>
-      </section>
-
-      <section>
-        <h4 class="text-lg text-semibold color-main uppercase">Experience</h4>
+        <h4 class="text-lg text-semibold color-main uppercase">Professional experience</h4>
         <div class="horizontal-separator"></div>
 
         <div class="job-bullet">
@@ -95,34 +72,22 @@
 
           <div class="job-bullets text-sm">
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Led frontend architecture</span> for a B2B AML and transaction-monitoring platform used by bank employees (alerts, case management, reporting, ML insights, billing, user permissions); set code structure and best practices for a team of four.</p>
+            <p><span class="text-semibold">Modernized the frontend architecture</span> of a banking AML and transaction-monitoring platform, breaking up an oversized 1,000+ line case-management component into focused components with separate API, state-management and view layers.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Rewrote the case-management module</span> (queue, case, event and event-details pages) and built a generic, type-aware filtering and sorting engine used by all tables, including dynamically generated columns, multi-value input, cross-column search and paged or load-more pagination.</p>
+            <p><span class="text-semibold">Rebuilt the case-management module</span> around a reusable, data-type-aware filtering system used by all tables (string, numeric, date and predefined-value filters, validation, sorting, shareable query-based state), with client-side filtering for smaller datasets and server-side filtering, sorting and pagination for data-heavy pages.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Supported client-side, server-side and mixed per-column filtering</span> through a translation layer between frontend filters and the backend format.</p>
+            <p><span class="text-semibold">Built the frontend for an in-app AI assistant</span> that answers product questions from the team's documentation, including a streaming client for Server-Sent Events (via an EventSource polyfill, outside the existing Axios/RTK Query setup) and a chat UI with a streaming typewriter-style text effect.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Delivered per-user personalization with permissions:</span> saved filters, shared queue filters managed by authorized users, and column visibility and ordering.</p>
+            <p><span class="text-semibold">Refactored state management to Redux Toolkit</span> with ID-based, memoized selectors and localized updates, avoiding table-wide re-renders. Introduced RTK Query and laid the foundations for its adoption across the application.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Created a configurable event-details page</span> with drag-and-drop field selection, responsive layouts and specialized field types such as maps, currency, country flags, deep links and expandable text.</p>
+            <p><span class="text-semibold">Designed and built a configurable event-details page</span> for heterogeneous event data, with default, team-shared and personal layouts, drag-and-drop field selection and specialized field types; added per-user saved filters, shared queue filters and column configuration with permissions.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Built charting for data-heavy pages</span> (time-series views, calculations across multiple ML models) and extended the reporting, ML and billing pages, including new table designs.</p>
-
-            <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Added an in-app AI chat assistant</span> that answers product questions and guides users through the application using product-team documentation.</p>
-
-            <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Refactored state management</span> to Redux Toolkit with memoized selectors and RTK Query, reducing unnecessary component re-renders.</p>
-
-            <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Introduced Domain-Driven Design</span> conventions, single-purpose pure functions and Storybook, with custom components, animations and chart types built with SCSS, CSS transitions and ApexCharts.</p>
-
-            <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Mentored developers and reviewed code</span>, serving as the team's go-to for React, Redux, DDD, Git workflow and clean code.</p>
+            <p><span class="text-semibold">Worked independently from high-level product requirements</span>, deciding implementation and interaction details with the designer and product stakeholders. Set code structure, Domain-Driven Design conventions and Storybook practices for a team of four, and mentored developers through code reviews.</p>
           </div>
         </div>
 
@@ -130,24 +95,24 @@
           <div class="job-title">
             <h6 class="text-base text-semibold">Full Stack Web Developer</h6>
             <span class="text-xs half-transparent">Oct 2023 - Apr 2024</span>
-            <span class="text-xs half-transparent">X3EAM LTD · Plovdiv, Bulgaria</span>
+            <span class="text-xs half-transparent">X3EAM LTD · Live sports streaming platform · Plovdiv, Bulgaria</span>
           </div>
 
           <div class="job-bullets text-sm">
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Built and maintained a web application</span> with React, Node.js and AWS, working mostly on the frontend with serverless backend functions.</p>
+            <p><span class="text-semibold">Built and maintained a live sports streaming platform</span> (mainly US college basketball, plus MMA and horse racing) with React, Node.js and AWS, working across the stack with a frontend focus.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Migrated the frontend</span> from JavaScript React with Context API to TypeScript React with Redux, improving maintainability and performance.</p>
+            <p><span class="text-semibold">Built backend features in Node.js serverless functions on AWS</span>: CRUD endpoints, authentication flows (registration, login, password reset) and transactional emails, including go-live notifications for subscribers of a creator's channel.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Integrated Snowflake, Mixpanel and Google Analytics</span> to surface data-driven insights and track product metrics.</p>
+            <p><span class="text-semibold">Extended the data model in DynamoDB and Elasticsearch</span> for users, creators (streamers), matches and streams, including the data behind match and channel search; extended existing API routes and wrote the frontend GraphQL queries consuming them.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Worked with AWS</span> DynamoDB, Elasticsearch and IAM; deployed via AWS Amplify and managed VPS environments; integrated GraphQL for data querying.</p>
+            <p><span class="text-semibold">Migrated the frontend</span> from JavaScript/Context API to TypeScript/Redux, improving maintainability and application structure.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Built responsive UI with Tailwind CSS</span> and gathered requirements directly from clients.</p>
+            <p><span class="text-semibold">Integrated product analytics and data services</span> (Snowflake, Mixpanel, Google Analytics), delivered responsive interfaces with Tailwind CSS, gathered requirements directly from clients and deployed through AWS Amplify.</p>
           </div>
         </div>
 
@@ -160,31 +125,19 @@
 
           <div class="job-bullets text-sm">
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Developed the frontend of a B2C esports betting platform</span>, later extended with casino games, using React and Redux. Worked across matches, match details, betslip, onboarding, general UI, third-party casino integrations and the back office.</p>
+            <p><span class="text-semibold">Progressed from mid-level to senior frontend developer</span>, growing from implementing individual features to contributing to frontend architecture, technical decisions and engineering practices across the team.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Implemented real-time betting UI over WebSockets</span>, handling market, offer, match and live-stream events while keeping status, scores, odds, stream availability and notifications in sync.</p>
+            <p><span class="text-semibold">Developed and maintained a large React/Redux platform</span> for esports betting and casino products, consuming microservice APIs documented in Swagger and covering matches, betslip, onboarding, third-party casino and payment integrations and the back office.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Optimized high-frequency updates with Redux slices and dedicated selectors</span>, reducing unnecessary re-renders; migrated class components to function components using store selectors.</p>
+            <p><span class="text-semibold">Implemented real-time betting UI over WebSockets</span>, keeping markets, odds, scores, match status, stream availability and notifications in sync, optimized with Redux slices and dedicated selectors.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Contributed most of the later JavaScript-to-TypeScript migration</span> and became the team's strongest TypeScript developer after the migration lead left, sharing knowledge with the team.</p>
+            <p><span class="text-semibold">Contributed most of the later JavaScript-to-TypeScript migration</span> and became the team's TypeScript go-to after the migration lead left, helping other developers adopt stronger typing.</p>
 
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Wrote Jest unit tests</span> for reducers and selectors for new and changed features, with a 100% coverage target; worked on a Vite back-office project tested with Vitest.</p>
-
-            <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Built “Mocker”, a development-only tool that simulates backend WebSocket events</span> so QA could trigger updates, creations and deletions on demand.</p>
-
-            <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Delivered compliance-related UI for Isle of Man certification</span>, including responsible gambling and self-exclusion pages, and integrated a third-party payments library.</p>
-
-            <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Consumed microservice APIs</span> documented in Swagger and worked with Webpack, react-i18next, Docker Compose and Figma; moved styling from LESS to CSS.</p>
-
-            <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Implemented much of the product's Google Analytics setup</span>and took part in backlog grooming, estimation, retrospectives and mentoring junior developers.</p>
+            <p><span class="text-semibold">Built "Mocker", a development-only tool that simulates backend WebSocket events</span> so QA could trigger updates on demand; wrote Jest unit tests with a 100% coverage target.</p>
           </div>
         </div>
 
@@ -210,8 +163,28 @@
 
           <div class="job-bullets text-sm">
             <span class="job-bullet-indicator text-2xl text-semibold">·</span>
-            <p><span class="text-semibold">Built frontend features for the Lexicon project in HTML, CSS and JavaScript </span> and tested across browsers and devices. Stayed on with the original team when Lanta took the project over from Dodona.</p>
+            <p><span class="text-semibold">Built frontend features for the Lexicon project in HTML, CSS and JavaScript</span> and tested across browsers and devices.</p>
           </div>
+        </div>
+      </section>
+
+      <section>
+        <h4 class="text-lg text-semibold color-main uppercase">Backend personal project</h4>
+        <div class="horizontal-separator"></div>
+
+        <h5 class="text-base">JobTracker API · Java 25, Spring Boot 4.1 · <a href="https://github.com/toshkatta/JobTracker" target="_blank">github.com/toshkatta/JobTracker</a></h5>
+        <div class="job-bullets text-sm">
+          <span class="job-bullet-indicator text-2xl text-semibold">·</span>
+          <p><span class="text-semibold">Built a REST API</span> with Spring Boot, Spring Data JPA and PostgreSQL: 12 endpoints for tracking job applications and interview notes, with filtering, sorting, pagination and Bean Validation, a controller/service/repository structure and Flyway migrations.</p>
+
+          <span class="job-bullet-indicator text-2xl text-semibold">·</span>
+          <p><span class="text-semibold">Implemented authentication with Spring Security</span>: BCrypt passwords, 15-minute JWT access tokens and single-use rotating refresh tokens, stored hashed, where replaying a used token revokes the whole session.</p>
+
+          <span class="job-bullet-indicator text-2xl text-semibold">·</span>
+          <p><span class="text-semibold">Enforced per-user data isolation</span> at the query level (another user's data returns 404, not 403) and returned identical login errors for unknown emails and wrong passwords to prevent account enumeration.</p>
+
+          <span class="job-bullet-indicator text-2xl text-semibold">·</span>
+          <p><span class="text-semibold">Tested, documented and automated</span>: 38 unit and integration tests (JUnit 5, Mockito, MockMvc, Testcontainers against real PostgreSQL) run by GitHub Actions with Checkstyle; OpenAPI 3 docs, RFC 9457 error responses and a multi-stage Docker image.</p>
         </div>
       </section>
 
@@ -237,6 +210,7 @@
           <span class="text-xs half-transparent">Art Academy, Plovdiv</span>
         </div>
       </section>
+
     </main>
   </body>
 </html>

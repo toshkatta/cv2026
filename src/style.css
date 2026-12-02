@@ -5,7 +5,7 @@ html {
 header {
   display: grid;
   grid-template-rows: repeat(3, auto);
-  gap: 12px  24px;
+  gap: 12px 24px;
   align-items: center;
   padding: 24px 12px;
   background: var(--bg-navy);
@@ -16,7 +16,7 @@ header {
   }
 
   img {
-    width: stretch;
+    width: 100%;
     max-width: 116px;
     aspect-ratio: 1;
     grid-row: 1/-1;

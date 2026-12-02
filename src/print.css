@@ -1,6 +1,11 @@
 @page {
   size: A4;
-  margin: 0;
+  margin: 10mm 0;
+}
+
+/* The header runs to the top edge of the first page. */
+@page :first {
+  margin-top: 0;
 }
 
 @media print {
@@ -19,5 +24,23 @@
 
   header img {
     grid-row: 1 / -1;
+  }
+
+  /* Denser text so both variants fit two pages with margins. */
+  .text-sm {
+    line-height: 18px;
+  }
+
+  /* Small blocks stay whole; sections and jobs may break between their parts. */
+  p,
+  .job-title {
+    break-inside: avoid;
+  }
+
+  /* Headings stay with the content that follows them. */
+  h1, h2, h3, h4, h5, h6,
+  .horizontal-separator,
+  .job-title {
+    break-after: avoid;
   }
 }
